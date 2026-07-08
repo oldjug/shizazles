@@ -134,6 +134,25 @@ Player enters lobby
 → empty seats fill with bots
 → room locks
 → RNG / Shuffle supports the deal
+
+Token: SHIZ
+Name: Shizazles Hold'em
+Network: Vitruveo Mainnet
+Chain ID: 1490
+Contract Address:
+0xE1B72328133C89F6d47E39dc08ed0274F4850073
+
+Deployer / Receiver:
+0x2926069E8a716de89C978c7A609348676C0e5A64
+
+Supply:
+1,000,000,000 SHIZ
+
+Decimals:
+18
+
+Minting:
+Fixed supply. No owner mint. No tax. No blacklist. No admin controls.
 → Game Engine runs the hand
 → narration records public-safe events
 → SHIZ ledger records table balance changes
