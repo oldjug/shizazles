@@ -3,7 +3,11 @@
 **Pronounced: Shiz-Ah-Zels**
 
 <p align="center">
-  <img src="assets/readme/shizazles-mark.png" alt="Shizazles Hold'em neon UFO and playing-card artwork" width="120">
+  <img src="assets/readme/shizazles-social-banner.jpg" alt="Shizazles Hold'em social poker table aboard a neon sci-fi station" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/readme/shizazles-mark.png" alt="Shizazles Hold'em neon UFO and playing-card artwork" width="72">
 </p>
 
 <p align="center">
