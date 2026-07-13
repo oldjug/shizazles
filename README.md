@@ -1,4 +1,4 @@
-# 🃏 Shizazles Hold’em
+# <img src="assets/readme/emoji/cards.png" alt="" width="30"> Shizazles Hold’em
 
 **Pronounced: Shiz-Ah-Zels**
 
@@ -30,7 +30,7 @@ Simple version:
 
 ---
 
-## 🧠 The Main Theme: The Game Engine Is the Brain
+## <img src="assets/readme/emoji/alien.png" alt="" width="26"> The Main Theme: The Game Engine Is the Brain
 
 The **Shizazles Game Engine** is the brain.
 
@@ -61,7 +61,7 @@ MCP does **not** decide the winner.
 
 ---
 
-## ⚡ The Second Theme: VTRU Rails Power the Game
+## <img src="assets/readme/emoji/zap.png" alt="" width="26"> The Second Theme: VTRU Rails Power the Game
 
 Vitruveo describes its developer stack as:
 
@@ -86,7 +86,7 @@ They power the game.
 
 ---
 
-## 🎮 The Third Theme: Social Game First
+## <img src="assets/readme/emoji/table.png" alt="" width="26"> The Third Theme: Social Game First
 
 Shizazles is simple on the surface:
 
@@ -109,7 +109,7 @@ That keeps the social/game side clean.
 
 ---
 
-## 🤔 Why This Is Being Built
+## <img src="assets/readme/emoji/peek.png" alt="" width="26"> Why This Is Being Built
 
 The best way to test an ecosystem is not another theory deck.
 
@@ -135,7 +135,7 @@ That is what Shizazles is testing.
 
 ---
 
-## 🛠️ What Is Being Built
+## <img src="assets/readme/emoji/rocket.png" alt="" width="26"> What Is Being Built
 
 Target flow:
 
@@ -177,7 +177,7 @@ Fixed supply. No owner mint. No tax. No blacklist. No admin controls.
 
 ---
 
-## 🔎 Public Test Evidence
+## <img src="assets/readme/emoji/signal.png" alt="" width="26"> Public Test Evidence
 
 The July 12, 2026 Vitruveo precompile evidence is published under:
 
