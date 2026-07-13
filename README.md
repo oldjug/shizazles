@@ -2,6 +2,16 @@
 
 **Pronounced: Shiz-Ah-Zels**
 
+<p align="center">
+  <img src="assets/readme/shizazles-mark.png" alt="Shizazles Hold'em neon UFO and playing-card artwork" width="220">
+</p>
+
+<p align="center">
+  <img src="assets/readme/community-alpha-preview.jpg" alt="Clipped preview of the Shizazles Community Playable Alpha interface" width="900">
+</p>
+
+<p align="center"><em>Private deterministic demo preview — presentation only, not a public wagering product.</em></p>
+
 **Shizazles Hold’em** is a fun social Hold’em-style room game built to stress-test the Vitruveo ecosystem and its embedded VTRU rails inside one application.
 
 The point is not price talk, promises, percentages, or financial hype.
