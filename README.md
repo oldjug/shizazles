@@ -3,7 +3,7 @@
 **Pronounced: Shiz-Ah-Zels**
 
 <p align="center">
-  <img src="assets/readme/shizazles-mark.png" alt="Shizazles Hold'em neon UFO and playing-card artwork" width="220">
+  <img src="assets/readme/shizazles-mark.png" alt="Shizazles Hold'em neon UFO and playing-card artwork" width="120">
 </p>
 
 <p align="center">
