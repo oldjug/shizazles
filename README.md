@@ -160,3 +160,13 @@ Fixed supply. No owner mint. No tax. No blacklist. No admin controls.
 → drum ticket registry tracks eligible humans
 → HOST can trigger recaps / alerts / workflows
 → MCP / Batch Balance / receipts support checks and review
+
+---
+
+## 🔎 Public Test Evidence
+
+The July 12, 2026 Vitruveo precompile evidence is published under:
+
+[`evidence/vitruveo-precompile-tests/2026-07-12/`](evidence/vitruveo-precompile-tests/2026-07-12/)
+
+It includes the reproducible test package, raw unsigned report, concise public report, signed transaction references, provenance hashes, and an explicit list of what the evidence does and does not prove.

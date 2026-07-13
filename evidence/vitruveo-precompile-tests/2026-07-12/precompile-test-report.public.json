@@ -1,0 +1,212 @@
+{
+  "generatedAt": "2026-07-12T18:59:58.344Z",
+  "rpcUrl": "https://rpc.vitruveo.ai",
+  "chainId": "1490",
+  "blockNumber": 3319873,
+  "signedTestsEnabled": false,
+  "signer": null,
+  "warning": "A revert with empty or malformed input does not prove a precompile is broken. Semantic tests require its documented encoding.",
+  "results": [
+    {
+      "name": "HOST",
+      "address": "0x0000000000000000000000000000000000000099",
+      "input": "0x",
+      "read": {
+        "status": "RESPONDED",
+        "outputBytes": 32,
+        "elapsedMs": 171
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "Passkey",
+      "address": "0x00000000000000000000000000000000000000AA",
+      "input": "0x",
+      "read": {
+        "status": "RESPONDED",
+        "outputBytes": 32,
+        "elapsedMs": 224
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "Shuffle",
+      "address": "0x00000000000000000000000000000000000000AB",
+      "input": "0x7368697a617a6c65732d746573742d31373833383832373938333433",
+      "read": {
+        "status": "PASS_52_UNIQUE_CARDS",
+        "outputBytes": 104,
+        "elapsedMs": 128,
+        "deck": {
+          "text": "S9CQCKCTSJC8D2H8DAHTS4H7D6SASTHJD8DQC5S2S6D7D3H6H2H9DKC2S8HAC4H4HQC3D5S3C9S5H5CJD9H3DTSKHKD4DJC7CASQC6S7",
+          "cards": [
+            "S9",
+            "CQ",
+            "CK",
+            "CT",
+            "SJ",
+            "C8",
+            "D2",
+            "H8",
+            "DA",
+            "HT",
+            "S4",
+            "H7",
+            "D6",
+            "SA",
+            "ST",
+            "HJ",
+            "D8",
+            "DQ",
+            "C5",
+            "S2",
+            "S6",
+            "D7",
+            "D3",
+            "H6",
+            "H2",
+            "H9",
+            "DK",
+            "C2",
+            "S8",
+            "HA",
+            "C4",
+            "H4",
+            "HQ",
+            "C3",
+            "D5",
+            "S3",
+            "C9",
+            "S5",
+            "H5",
+            "CJ",
+            "D9",
+            "H3",
+            "DT",
+            "SK",
+            "HK",
+            "D4",
+            "DJ",
+            "C7",
+            "CA",
+            "SQ",
+            "C6",
+            "S7"
+          ],
+          "valid": true
+        }
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "BatchBalance",
+      "address": "0x00000000000000000000000000000000000000bb",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 117
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "IBC_or_BatchBalanceNative",
+      "address": "0x00000000000000000000000000000000000000Bc",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 123
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "CompoundInterest",
+      "address": "0x00000000000000000000000000000000000000cc",
+      "input": "0x",
+      "read": {
+        "status": "EMPTY_RESPONSE",
+        "outputBytes": 0,
+        "elapsedMs": 128
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "Trend",
+      "address": "0x00000000000000000000000000000000000000dc",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 120
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "MerkleProof",
+      "address": "0x00000000000000000000000000000000000000dd",
+      "input": "0x",
+      "read": {
+        "status": "EMPTY_RESPONSE",
+        "outputBytes": 0,
+        "elapsedMs": 120
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "BatchSendNative",
+      "address": "0x00000000000000000000000000000000000000ec",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 120
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "BatchSendERC20",
+      "address": "0x00000000000000000000000000000000000000eE",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 115
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "RNG",
+      "address": "0x00000000000000000000000000000000000000ff",
+      "input": "0x7368697a617a6c65732d746573742d31373833383832373938333433",
+      "read": {
+        "status": "RESPONDED",
+        "outputBytes": 3744,
+        "elapsedMs": 125
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    }
+  ]
+}

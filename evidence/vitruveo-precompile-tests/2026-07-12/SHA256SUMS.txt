@@ -1,0 +1,3 @@
+c3632c7aff8e69929500e6951b43feb42b5650f70e1cb0b053dcc624a1666dcb  Shizazles_Vitruveo_Precompile_Tests.zip
+6f7714b590ae47874dd8fe846706e6ce3dba940730f9b271a55500462c285557  precompile-test-report.raw.json
+886abc8a764a6d923919d6ecc2b8866e55f92517edde994fd2cc654341c18d78  precompile-test-report.public.json

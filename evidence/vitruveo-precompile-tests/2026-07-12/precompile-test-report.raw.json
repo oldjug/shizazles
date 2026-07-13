@@ -1,0 +1,218 @@
+{
+  "generatedAt": "2026-07-12T18:59:58.344Z",
+  "rpcUrl": "https://rpc.vitruveo.ai",
+  "chainId": "1490",
+  "blockNumber": 3319873,
+  "signedTestsEnabled": false,
+  "signer": null,
+  "warning": "A revert with empty or malformed input does not prove a precompile is broken. Semantic tests require its documented encoding.",
+  "results": [
+    {
+      "name": "HOST",
+      "address": "0x0000000000000000000000000000000000000099",
+      "input": "0x",
+      "read": {
+        "status": "RESPONDED",
+        "output": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "outputBytes": 32,
+        "elapsedMs": 171
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "Passkey",
+      "address": "0x00000000000000000000000000000000000000AA",
+      "input": "0x",
+      "read": {
+        "status": "RESPONDED",
+        "output": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "outputBytes": 32,
+        "elapsedMs": 224
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "Shuffle",
+      "address": "0x00000000000000000000000000000000000000AB",
+      "input": "0x7368697a617a6c65732d746573742d31373833383832373938333433",
+      "read": {
+        "status": "PASS_52_UNIQUE_CARDS",
+        "output": "0x53394351434b4354534a4338443248384441485453344837443653415354484a4438445143355332533644374433483648324839444b433253384841433448344851433344355333433953354835434a443948334454534b484b4434444a43374341535143365337",
+        "outputBytes": 104,
+        "elapsedMs": 128,
+        "deck": {
+          "text": "S9CQCKCTSJC8D2H8DAHTS4H7D6SASTHJD8DQC5S2S6D7D3H6H2H9DKC2S8HAC4H4HQC3D5S3C9S5H5CJD9H3DTSKHKD4DJC7CASQC6S7",
+          "cards": [
+            "S9",
+            "CQ",
+            "CK",
+            "CT",
+            "SJ",
+            "C8",
+            "D2",
+            "H8",
+            "DA",
+            "HT",
+            "S4",
+            "H7",
+            "D6",
+            "SA",
+            "ST",
+            "HJ",
+            "D8",
+            "DQ",
+            "C5",
+            "S2",
+            "S6",
+            "D7",
+            "D3",
+            "H6",
+            "H2",
+            "H9",
+            "DK",
+            "C2",
+            "S8",
+            "HA",
+            "C4",
+            "H4",
+            "HQ",
+            "C3",
+            "D5",
+            "S3",
+            "C9",
+            "S5",
+            "H5",
+            "CJ",
+            "D9",
+            "H3",
+            "DT",
+            "SK",
+            "HK",
+            "D4",
+            "DJ",
+            "C7",
+            "CA",
+            "SQ",
+            "C6",
+            "S7"
+          ],
+          "valid": true
+        }
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "BatchBalance",
+      "address": "0x00000000000000000000000000000000000000bb",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 117
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "IBC_or_BatchBalanceNative",
+      "address": "0x00000000000000000000000000000000000000Bc",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 123
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "CompoundInterest",
+      "address": "0x00000000000000000000000000000000000000cc",
+      "input": "0x",
+      "read": {
+        "status": "EMPTY_RESPONSE",
+        "output": "0x",
+        "outputBytes": 0,
+        "elapsedMs": 128
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "Trend",
+      "address": "0x00000000000000000000000000000000000000dc",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 120
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "MerkleProof",
+      "address": "0x00000000000000000000000000000000000000dd",
+      "input": "0x",
+      "read": {
+        "status": "EMPTY_RESPONSE",
+        "output": "0x",
+        "outputBytes": 0,
+        "elapsedMs": 120
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "BatchSendNative",
+      "address": "0x00000000000000000000000000000000000000ec",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 120
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "BatchSendERC20",
+      "address": "0x00000000000000000000000000000000000000eE",
+      "input": "0x",
+      "read": {
+        "status": "REVERTED",
+        "error": "missing revert data",
+        "elapsedMs": 115
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "name": "RNG",
+      "address": "0x00000000000000000000000000000000000000ff",
+      "input": "0x7368697a617a6c65732d746573742d31373833383832373938333433",
+      "read": {
+        "status": "RESPONDED",
+        "output": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000733309df641c58ab96407568e4e31caf5d7efe752b810c371990b3b80323213b0a40da089399b17c14c33c3be003e286e81f2ab31b925eed74d07bf64718bede7ccb7b9dcd9e14c365f5f34f3b8dc9bd0d212d582e3ebd86e0e9107c3ab42a9cd769fdde731d3dcedbd5afa9446a8592cd748659138e995dd820afdfebe9002200c24b1713a654d3991ee55c199a653ac7f15c39636d9488171085ed5d4c203aab06b5dd4fd6707d03dfe7ed6726203509f66d01418da84a1c87febca914dc25ce02c8c6e95fe54cbb5f8265c1fac490d115ff35fb3dea70b966e60159a064242b47db01bf4da4ec22d673d75ea37790c95d81314d31a83c947e5885c8a4b2f2942e6c987d5ed008534fb6da49b6a862a8f147fdff8b77a7e4e5453964c293e39d590af50dec84f33b41597993c3d7e7fdc2979afcd2b41fdff6209bb5291ccd23ff80323fb933ec9a477d431e8c5188bb88113159d68a9eca646754e803220d8dc5a488210efe99d32902dcfaf2c7c86b2275b42800dcf45cb6f481c1d87268f7501cec4a1111dcd6c5f86d45045a153d651d4c9fcfac5a2a1340f99c1f5409c51c0dc3d906174bcb585c612dec6ed11ecc24ffd9933811a5a551ba4528ae6aa785d8c96327f560660a0d0b99965b62891864bd71a29f64160eb392eaba3cfd2cba23a2d1df217fb4c8608691f3e55a08f8f69e0d682b412cdb4c47343bf2ca6828136f6302df733a40a4871977e0164b221c58268ce5d0456051c0c17b8dba56caa015d42e905cac041b38a0a3e475c09cb4ff1db77bc9cf8f15daf631c44fd33c906c8667e3637ac81552238b2bb3e703ba1930a2c27df9ec784fbcee7cead1e2906686ce70865e3766be33df062a38548a62674b73d6c70d9c65be44278607ac958db3ee8e8703c0acffd27d54ac38fd46405b59f791b44febbf57df004100857173b73e0e0d290299f3c45222ae7135f031161a36156a5bf2462f32e2d4ca2cdc43542396d290c977598a4ab50708e5e4a184a7c4938fdd2cd6bdb37381f59d4827ed1e096fa85b79a22a75aed9bf0a30c28e6ab1b416e4193263916ef0e1edbcc3b7e51484c67f6cc664158e597e2c588be34bfe4ec7785d277cb36e145482f27e8599d6e3f8dea1ce29588b7634242c8aa80e2a7df075a1b3d993f260f4470634e0723b3a22d4154795a508d9b66ba8569ae7b7834a03379a61b5bbc5fc7386f4ba8792dc3427c59b3539234c0c4bb77fd4f9d72b20751726c48b5c1b564f2730532bcd6e7f5a1d2c1b1f92cdf8af6ec870128f87ed0c73efed2092e482159dfaee8d0d357831fc194572169e932ee0311f896f976e94c504136fcde00bafa9fbce47a77e1b9ffe73cf07c63a90e62e8acbd1d0ef419b7b56c5efa33b68c1e7e450010f77f3769762513797c8e8da8e89089b92ead6e3a72a0bc9f3e6b0ed61b4bb9c7a63cbcc7998b15b42924d7a2c5412a35f195d45a54fbc23950558163140f68b208db6f438158e5771a4f790870ecf9d805a72ce9247506c1c4eeb2d9a4ed79d45a5457f5fefb67366e077fe42b1fe4181144312ac9e39de5b44f5fdbd66cae1c9267569b047afd62210f361507eacbba3b359ee9966ac2aecfa19576288e474d649498766d522da6ad12912b4e3abf343f6469e61d7164aad5022ff12366b45dce7eed7628d61f78d0a94d35cda7be5a668383048c7e930c6d49eea5740ae8086a5dbe99e7b5204a97ca93c1969c984a1ae1881fe7f635cccec9b2b05ba83e88d8b1196ded01b661f30cb6174fa6db285a52246eddfa8ba0fe4cd6badc259274743dfc948b4877d396eb886f94e0cebe4b686144c042548cf8ed052dc5f3216fe87b408f80850f72fa9a19a62caf953a302a905bb22cc43be1d6bd932c7ae5cfa9284be648c5b2c05f19be3b61dcfd11cbce05f7e442394e0cfffc4277db0946a2b4f096c5e74d59d1291e69a25527b0a4608820068a3bedabb6baa75e312cec5daf6741434d28ff0246f58ef3199e77cc9ad1ca88ed41c1f893974295f86df3f2df2e306b3b7814ed2f5cabf5d0ba8cccfd54977e249df5a9dd8b0b7df38288039d8cfc7aaf237711307395ac17cd049711dd5f79b4ac20e1267d4873a2dec189076be346eea8ccda936fc8753e458ba1e99233c56187690e7ad441abfaab09239ca1bb64dc9c81a51df222d84f535a221efcc58b89510654541fbbf71ef8d28f4c37f40b1b82261b48f96aba83eaf02e99e585eb6e607b1f403a58345a182ff7c0e20e2067e60748db1224649efd36c84123e5d168315eae44ab644d4800ba9b57a7c9df4b5213d023a7925a70c32d2317cc648270beae909b6b3120bec5258156fe9a64a7c29eda9ac0623daf5a5822a1e326dd45ccf3abe11836862cac00dc53cfcfb14023020b46968229ad9b0c8befa8c33540fe205b4fb98bbd49f3bfde3b439b90fa2c194e4c6911f9ec90b3609406c249dfcf79375013ba1c4d0128bf79e7e1e95269ffd9166316171f64d8ccd29901493b555bd0290b18fb567fecd7782d282b62c2e7326a6d37bbb0ac0544bc71ebffe39275715d308a1e2d53d8de906c40df4e3818dcda16572f28a5cefd5d03c507f8ce720e9572990315c5608c938eb9c48fa2d214732ceb53853da4bdb515b42b1fe72fb14270a08b105698dbd204915d2f25c8604d8a92d19de0b11e1fc289bdedd966f22f4e1cffbaeda1f629e267f211a4c9dc6157812480152c31fe83b3ace0bdca2bb07adb32271a3d9a360f785f90c1654de6b5f90e583b7952906e4d8cfb87d75182798141f85170bd786e1136e078ca9354cbb1d029e33712425e188c3bd5af26841615286fbe77d7d8daf409bfcb19fd01587087986dbdbfc92aa3f5ca83175a95a913c34cda36840d81027ceb51140486a3d108db7dc4dc95eaf9e7a9c5d9986a2eebf48a4836272aac595bd3263ac5dda8f879ee06d93ae72e55b52db967eda5c2ca0402b1db702361250cabd23a86bbdd71d7f5cbc78dea8d1ec309d7d3e68fe5e14c7b10c0fbb14862a01edb5083fd47abdaf75e8b6105a0001afc0cb43debdf4abbcb55bf4b245e47acbdd6e027af645c17fbcea3e86bb142e9e583fb1f31b8131654ef96c61f94a456118be3a35776cf4a3e89b5ddbaac18c2c06d76b8f7f3dfecd45614c33c5a166df166c8e2e3840fad42932218cab459b6926b7f70409cf5fa3896b727cb66ad283da93e46534b2da56c837b8f0ebbc7c4e7ead59f15a3715c70a2dc64427ca3c5d066ec63c378c77713987d116dee976470812572c403e70b8bc4ca3d822a515929f6f48858963e21fc1004aee4bfcccd43ea5315d0add3aa6c9f9ea7bad705571ad7d718b3edd8a5d72795b2e2a4d47ef43ebd2b4db9ee0f734a63a97fe2dafb14377a52a5dd7eba83e21b0fd430b8c0205b2c496421b6940bf77071da45085c45a0690da8b4b92ca5af7004710e931d2ed0fd1c8bb5443a77d82c1a04cd8205d1f1609570154bcc6c69e2f3db45d49f3d0987506b9419ccfb575861725fa43606a1ffddb840fa75956dae607682be76ee8d9f0f9462394d391c0b6e581d42eaef3221ad6b8e4c5d4904bc1c7fcfbb527f5fc58c9ec97270ac84c2f7f5a33e8ebdc1fed696d42c1cb5f1a835ba7f4933624a409b03fa6f4c0c62011d3a232c664d0a9f6e527972a92978fd7e21c7ef6a18663320391a6b43c115e14379297402474f879ab4ad48b4445fbe219e21595cf2e098e3b9430231bf88c68a6bd98ac05232b6122a03111f3ea193e43639f9dbcd436859fed940b2c41829b5bfd21fe153b9d0557ef55e559307c3404cbb934d54e53a1fc77a7acab5a18cc60f944c5392755d0f737ed96bf7edac2446af2943d683e9507ac11f44e6de2d67e82c4d902cf46ec5a2e91dfc26cdff8c46c5d4ae45e45d2516bfc56e6da00af930bfc4f5d861a627c149a286a1d24939ef56efd87210b084b000be804512fbb55085497df242c73e5b4608e6b0cf739f663fcb3fcb97cafb0cb1947897eff02961350839c9031572bd56112abb098ca55554d6f252c4a6e748b94292becfb16c25d22d06219d7300740804e7dee491bc03552e8319c67a8f559520ac1f1854a7627511003106d49f17cba0b063d8ddd3763075c0806a74b127e9ddfa1b9b75959307b0a29928e0841a003776f16020c44f6885ed592bc8de3514faef63ccf5df1422542a1376cdfe2aecc434ad9d5a8be611ae1788945c43330f882a9092448b2e56ddbabb4738f8f27e077e25f685901b4f6be6a40e390ae9244096a473a123b77b525e768e52eaa21b1edde40fa0b99d1066369b427ad053e55512a3e0228c801ecee6e5692789c38a748b79b8511cb0037fb803ea688bc6553aa3e47cd1fb10cfadf66b0e016ecd0b801cf5698ab35cc062923b71e81d537b165c575b59ffb72f2fb97695899a7d13e1f2f79dac65ffea8da5fe9fe38ad8ce7df1229065e306fac9a5721aedb9c087d78f60fb7b0693e59471e3e82abe5003cc95e0562f238698bcaa3cd7a754ba809f781552fe75af8784c2eb5d93c16f3cee2a01aca942827bb8c4274f7020c573c4d0cd17fa8f71557a939f500954b5c15be71fe1bb87fa9c6274f10b248cf2bccec68439deb8300a7e4d3a212f9b6d3e6aef66b59e65b091b326a4242ace6c09fca015c5f4b99feb64565c9f84a9f6c28f0bfb950c342ddc4e3d0c5ba6748a5763b282ef413d291270e52b35158e0a939da603befd8318c98580fa59dd7fb5dd3dda05d552deb06ea03ebbcde8549e23c514b8a2d4a12f9adfd03150da3f895c49512d1984c84a8a31640b7e00f01b880f8513cb283943b3de38599b811b96ceb1a12938568d76280a788c5f57b9b81accbe1e495cef5c87f0e63fb424e6fc7ef985446d2e54504ac14d4588a23ed473c0f5fb67462cda50116064f1d59c47b27cfa62b37485584e664b0e641ca291270f11b3ca6e1f7aeb0e205f7d95176c4cc2fcc9312185ea1e8142428ca1f1d6215ddf01b035cdeacb0ed6200d5f435237a940164295215f6f83533645bf2d5bffd2036a541b20afb66d5e041efcf711c91d4a7b8b076f31bbd7c26c8fdad087699fe2a7e731fb4155a976354c67f9070c59d1eabc47125da17e41b8f5699ed6ef80e53806e745b1373892c77f264f8458471021e999c2f5a1326029d191cc573",
+        "outputBytes": 3744,
+        "elapsedMs": 125
+      },
+      "signed": {
+        "status": "DISABLED"
+      }
+    }
+  ]
+}
